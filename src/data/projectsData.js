@@ -35,7 +35,7 @@ export const projectsData = [,
     media: 'https://cdn.lucasmcallister.com/helpity/helpity_hero.mp4',
     mediaType: 'video',
     component: HelpityProject,
-    disabled: true,
+    disabled: false,
     extra: {
       info: 'Try it out',
       link: 'https://www.helpity.app'

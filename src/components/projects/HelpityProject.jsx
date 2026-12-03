@@ -73,6 +73,8 @@ export default function HelpityProject({getGraphic}) {
         <video src='https://cdn.lucasmcallister.com/helpity/helpity_demo.mp4' className='block w-full h-auto' autoPlay muted loop playsInline aria-label='Helpity (AI assistant) demo'/>
       </div>
       <hr className="DIVIDER w-full border-0 border-t border-neutral-200 dark:border-zinc-800 my-6 sm:my-8 md:my-12 lg:my-16" />
+      <div className='relative w-full h-[30rem] lg:h-[38rem] overflow-x-visible overflow-y-clip -mt-8 pt-8 mb-30'>
+        <div inert aria-hidden='true' className='flex flex-col gap-8 lg:gap-16 blur-md select-none pointer-events-none'>
       <div className='subsectionContainer flex flex-col sm:flex-row gap-4 sm:gap-24 md:gap-32 lg:gap-48 2xl:gap-60 justify-between lg:justify-start'>
         <h2 className='text-2xl font-otto xl:text-4xl font-semibold tracking-tighter'>Research</h2>
         <div className='flex flex-col w-full min-w-0 2xl:max-w-[90%]'>
@@ -193,6 +195,13 @@ export default function HelpityProject({getGraphic}) {
           </div>
         </section>
         <hr className="DIVIDER w-full border-0 border-t border-neutral-200 dark:border-zinc-800 my-6 sm:my-8 md:my-12 lg:my-16" />
+        </div>
+        <div className='absolute inset-0 flex items-center justify-center bg-gradient-to-b from-transparent via-white/40 to-white dark:via-neutral-900/40 dark:to-neutral-900'>
+          <div className='px-5 py-2.5 rounded-full border border-neutral-300 dark:border-zinc-700 bg-white/80 dark:bg-neutral-900/80 backdrop-blur-sm font-departure uppercase tracking-wide text-sm lg:text-base'>
+            Coming soon, come back later!
+          </div>
+        </div>
+      </div>
     </section>
   </div>
   )
