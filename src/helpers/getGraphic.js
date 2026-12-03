@@ -82,6 +82,10 @@ const graphics = {
   differentiation: {
     light: "https://cdn.lucasmcallister.com/trajectory/differentiation_light.avif",
     dark: "https://cdn.lucasmcallister.com/trajectory/differentiation_dark.avif"
+  },
+  evidence: {
+    light: "https://cdn.lucasmcallister.com/helpity/evidence.avif",
+    dark: "https://cdn.lucasmcallister.com/helpity/evidence_dark.avif"
   }
 };
 

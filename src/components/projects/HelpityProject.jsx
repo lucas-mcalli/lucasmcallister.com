@@ -17,7 +17,7 @@ function NumberBadge({ n }) {
   );
 }
 
-export default function HelpityProject() {
+export default function HelpityProject({getGraphic}) {
 
   return (
     <div className='w-full mx-auto text-pretty [&_h3]:text-balance [&_h4]:text-balance'>
@@ -30,14 +30,10 @@ export default function HelpityProject() {
           <p className='font-sans text-sm lg:text-base text-gray-500 w-full 2xl:max-w-[80%] text-balance'>
             Platforms like Codio and zyBooks center on self-paced, asynchronous assignments, even though industry work is collaborative, built on pair programming, code review, and shared codebases.</p>
           <p className='font-sans text-sm lg:text-base text-gray-500 w-full 2xl:max-w-[80%] text-balance'>
-            Meanwhile, instructors who want to guide students through code live often fall back on screen-sharing from an individual text editor, which lets students watch but gives them no way to take part or get help in the moment.</p>
+            Meanwhile, instructors juggle slides and a share screen while students try to follow along in separate editors of their own with few ways to take part or get help in the moment.</p>
         </div>
       </div>
-      <div className='w-full flex gap-6 lg:gap-12 xl:gap-24 justify-center py-5'>
-        <Placeholder label='Example 1' aspect='aspect-[9/19]' className='max-w-40 md:max-w-60 xl:max-w-72' />
-        <Placeholder label='Example 2' aspect='aspect-[9/19]' className='max-w-40 md:max-w-60 xl:max-w-72' />
-        <Placeholder label='Example 3' aspect='aspect-[9/19]' className='hidden md:flex max-w-60 xl:max-w-72' />
-      </div>
+      <img src={getGraphic("evidence")} className='block w-full h-auto' alt='Evidence of asynchronous, solitary work on academic coding platforms' />
       <hr className="DIVIDER w-full border-0 border-t border-neutral-200 dark:border-zinc-800 my-6 sm:my-8 md:my-12 lg:my-16" />
       <div className='subsectionContainer flex flex-col sm:flex-row gap-4 sm:gap-24 md:gap-32 lg:gap-48 2xl:gap-60 justify-between lg:justify-start'>
         <h2 className='text-2xl font-otto xl:text-4xl font-semibold tracking-tighter'>Solution</h2>
